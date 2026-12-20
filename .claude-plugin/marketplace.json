@@ -1,0 +1,11 @@
+{
+  "name": "product-demo-video-skill",
+  "owner": { "name": "Chiranjeev Kumar", "url": "https://github.com/chiranjeevbitm" },
+  "plugins": [
+    {
+      "name": "product-demo-video",
+      "source": "./",
+      "description": "Skill that turns a product's screenshots into motion-designed sales demo videos in Remotion: landscape long and short cuts plus a 9:16 Reels/Shorts cut with original beat-synced music."
+    }
+  ]
+}

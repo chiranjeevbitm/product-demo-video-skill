@@ -1,0 +1,10 @@
+{
+  "name": "product-demo-video",
+  "version": "1.0.0",
+  "description": "Make sales demo videos of a software product from its screenshots in Remotion: camera moves, deep zooms, highlights, cursor clicks, original music, and a 9:16 cut for Reels and Shorts.",
+  "author": { "name": "Chiranjeev Kumar", "url": "https://github.com/chiranjeevbitm" },
+  "homepage": "https://github.com/chiranjeevbitm/product-demo-video-skill",
+  "repository": "https://github.com/chiranjeevbitm/product-demo-video-skill",
+  "license": "MIT",
+  "keywords": ["video", "remotion", "product-demo", "reels", "shorts", "motion-design"]
+}

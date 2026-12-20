@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+out/
+*_qa/
+.render.env
+# Real screenshots and generated audio never go in git (screens can hold personal data).
+**/public/shots/
+**/public/shots2x/
+**/public/audio/

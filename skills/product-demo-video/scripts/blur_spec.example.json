@@ -1,0 +1,5 @@
+{
+  "O1": {"src": "Owner-Admin/img-001.png", "boxes": [[452, 108, 612, 142], [58, 742, 205, 800]]},
+  "O4": {"src": "Owner-Admin/img-004.png", "boxes": []},
+  "B8": {"src": "Billing-counter/img-008.png", "boxes": [[375, 185, 650, 252]], "radius": 9}
+}
