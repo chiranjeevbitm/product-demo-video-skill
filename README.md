@@ -14,8 +14,7 @@ Code plugin**, so an agent can run the pipeline and stop where a human has to de
 </p>
 
 **Sample:** the 90-second vertical demo of ITM HMS (a hospital management system by Arogya Pulse AI), made with this
-skill. [Watch the 720p sample](assets/sample-vertical-90s-720p.mp4) (10 MB) or download the full 1080x1920 file from
-the [v1.0.0 release](https://github.com/chiranjeevbitm/product-demo-video-skill/releases/tag/v1.0.0) (70 MB).
+skill. [Watch the sample](assets/sample-vertical-90s-720p.mp4) (720x1280, 10 MB; the original render is 1080x1920).
 Patient and staff names in the screens are blurred.
 
 ## What one real run produced
@@ -65,9 +64,8 @@ So changing a claim, a phone number or the order of scenes is a one-line edit an
 ```
 **Claude Code (plain skill):** copy `skills/product-demo-video` to `~/.claude/skills/` (or `.claude/skills/` in a project).
 
-**Claude.ai / Claude desktop:** download `product-demo-video.skill` from the
-[release](https://github.com/chiranjeevbitm/product-demo-video-skill/releases/tag/v1.0.0) and upload it under
-Settings > Capabilities > Skills.
+**Claude.ai / Claude desktop:** download [`dist/product-demo-video.skill`](dist/product-demo-video.skill) and upload it
+under Settings > Capabilities > Skills.
 
 Then ask: *"Make a 50-second sales demo and a vertical Reel of my app from these screenshots."*
 
@@ -93,6 +91,7 @@ skills/product-demo-video/
   scripts/                    setup, blur, upscale, music synth, render, QA, PDF extract, placeholder screens
   template/                   the Remotion project (worked example: ITM HMS), stand-in screens generated on setup
 assets/                       sample video (720p), GIF preview, poster
+dist/product-demo-video.skill packaged skill for Claude.ai / desktop upload
 docs/how-it-was-built.md      end-to-end record of the sample build
 .claude-plugin/               plugin + marketplace manifests
 ```

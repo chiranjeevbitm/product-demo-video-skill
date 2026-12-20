@@ -133,5 +133,5 @@ renders in minutes at concurrency 4.
 crisp, nothing private readable, nothing under the app buttons, every claim still true.
 
 ## 9. Deliver
-Send the MP4s (they are too big for most chats: share a file link or a GitHub Release asset). Say what the music is,
+Send the MP4s (they are too big for most chats: share a file link, a GitHub Release asset or a 720p copy). Say what the music is,
 what you could not check (sound), and which claims are pending. Keep the source; a changed claim is a one-prop re-render.
